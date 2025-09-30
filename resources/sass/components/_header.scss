@@ -1,0 +1,132 @@
+.header {
+  position: relative;
+  background-color: #23BED0;
+
+  &-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top: 2px solid #F40E29;
+    @media (max-width: 374px) {
+      display: none;
+    }
+  }
+
+  &__image {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    max-width: 144rem;
+    margin: 0 auto;
+    height: 8rem;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    @media (max-width: 767px) {
+      height: 4rem;
+    }
+
+  }
+
+  &-nav {
+    ul {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 3rem;
+
+      @media (max-width: 1200px) {
+        gap: 2rem;
+      }
+      @media (max-width: 1024px) {
+        flex-wrap: wrap;
+      }
+      @media (max-width: 450px) {
+        flex-direction: column;
+        gap: 0;
+      }
+    }
+
+    li {
+
+      @media (max-width: 450px) {
+        width: 100%;
+      }
+    }
+
+    a {
+      display: inline-flex;
+      font-family: "Titillium Web", sans-serif;
+      font-weight: 600;
+      font-style: normal;
+      color: #000;
+      text-transform: uppercase;
+      font-size: 1.4rem;
+
+      &:hover, &.active, &:active {
+        color: #fff;
+      }
+
+      @media (max-width: 450px) {
+        width: 100%;
+        justify-content: flex-end;
+        padding: 0.6rem 1rem;
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 1024px) {
+      border-top: 2px solid #F40E29;
+      position: absolute;
+      padding: 2rem;
+      width: calc(100% + 3.2rem);
+      min-height: 8rem;
+      z-index: 1;
+      background-color: #23BED0;
+      right: -1.6rem;
+      top: 100%;
+      opacity: 0;
+      transform: translateY(1rem);
+      pointer-events: none;
+      transition: 0.4s ease-in-out;
+    }
+
+    &.active{
+
+      @media (max-width: 1024px) {
+
+        opacity: 1;
+        transform: translateY(0);
+        pointer-events: auto;
+      }
+    }
+
+  }
+
+  &-container {
+    position: relative;
+    padding: 3rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4rem;
+  }
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 21rem;
+  height: 4rem;
+  flex-grow: 0;
+  flex-shrink: 0;
+  transition: 0.4s ease-in-out;
+  &:hover{
+    transform: scale(1.1);
+  }
+  @media (max-width: 767px) {
+    width: 20rem;
+    height: 3rem;
+  }
+}
